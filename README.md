@@ -29,9 +29,12 @@ Connection settings come from environment variables (`MYSQL_HOST`, `MYSQL_PORT`,
 ## Files
 
 - `schema.sql` — database and table creation (keys, foreign keys, checks)
-- `seed.sql` — sample students, teachers, courses, enrollments, grades
+- `seed.sql` — sample data: 30 students, 8 teachers, 8 courses, 122 enrollments, 122 grades
 - `queries.sql` — JOIN, GROUP BY, AVG and subquery examples
 - `app.py` — Python CLI using `mysql-connector-python`
+- `index.html` / `style.css` / `script.js` — web front-end dashboard with student & teacher profile cards
+
+Live demo: https://ismailaittaleb.github.io/mysql-school-management/
 
 ## Example queries
 
