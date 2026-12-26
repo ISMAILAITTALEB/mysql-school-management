@@ -2,7 +2,7 @@
 
 Setup:
     pip install mysql-connector-python
-    docker compose up -d        # starts MySQL + Adminer
+    # make sure MySQL is running on your computer
     python app.py init          # create tables + seed data
     python app.py students
     python app.py averages

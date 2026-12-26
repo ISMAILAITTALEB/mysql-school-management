@@ -1,6 +1,6 @@
 # MySQL School Management System
 
-A MySQL database project: students, teachers, courses, enrollments and grades — with a Python CLI to manage it.
+A MySQL database project: students, teachers, courses, enrollments and grades — with a Python CLI and a web front-end to manage it.
 
 ## Database design
 
@@ -12,10 +12,11 @@ A MySQL database project: students, teachers, courses, enrollments and grades �
 | `enrollments` | Many-to-many: students ↔ courses |
 | `grades` | Grades from 0 to 20 per student/course |
 
-## Quick start (Docker)
+## Quick start
+
+Install MySQL 8 on your computer, then:
 
 ```bash
-docker compose up -d          # MySQL on 3306, Adminer on http://localhost:8080
 pip install -r requirements.txt
 python app.py init            # create tables + seed data
 python app.py students
@@ -23,7 +24,7 @@ python app.py averages
 python app.py add-student "Ali" "Rami" "ali@example.com"
 ```
 
-Adminer login: server `mysql`, user `root`, password `root`, database `school_management`.
+Connection settings come from environment variables (`MYSQL_HOST`, `MYSQL_PORT`, `MYSQL_USER`, `MYSQL_PASSWORD`, `MYSQL_DATABASE`) and default to `127.0.0.1:3306`, user `root`, password `root`.
 
 ## Files
 
@@ -31,7 +32,6 @@ Adminer login: server `mysql`, user `root`, password `root`, database `school_ma
 - `seed.sql` — sample students, teachers, courses, enrollments, grades
 - `queries.sql` — JOIN, GROUP BY, AVG and subquery examples
 - `app.py` — Python CLI using `mysql-connector-python`
-- `docker-compose.yml` — MySQL 8 + Adminer
 
 ## Example queries
 
