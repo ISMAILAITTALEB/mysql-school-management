@@ -58,3 +58,37 @@ tbody tr:hover{background:#fafafa}
 footer{color:var(--faint);font-size:12.5px;text-align:center;margin-top:26px}
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.course-grid{grid-template-columns:1fr}}
 @media(max-width:680px){body{flex-direction:column}.sidebar{width:100%;height:auto;position:static;flex-direction:row;flex-wrap:wrap;align-items:center}.logo{padding:0}.sidebar nav{display:flex}.nav-label,.side-user{display:none}main{padding:22px 16px}}
+
+.view-btn{border:1px solid var(--line);background:#fff;color:var(--accent);font:inherit;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;cursor:pointer}
+.view-btn:hover{background:var(--accent-soft);border-color:var(--accent)}
+.profile-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.teacher-card{border:1px solid var(--line);border-radius:14px;padding:20px 16px;text-align:center;cursor:pointer;background:#fff;transition:border-color .15s,box-shadow .15s}
+.teacher-card:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(37,99,235,.10)}
+.teacher-card .avatar{width:58px;height:58px;font-size:19px;background:var(--accent);margin:0 auto 12px}
+.teacher-card h3{margin:0 0 3px;font-size:15px}
+.teacher-card .subject{color:var(--accent);font-weight:700;font-size:12.5px}
+.teacher-card .email{color:var(--muted);font-size:12px;margin-top:6px;word-break:break-all}
+.teacher-card .meta{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:center;gap:18px;font-size:12.5px;color:var(--muted)}
+.teacher-card .meta b{display:block;color:var(--ink);font-size:15px}
+.modal-backdrop{position:fixed;inset:0;background:rgba(24,24,27,.45);display:grid;place-items:center;padding:18px;z-index:50}
+.modal-backdrop[hidden]{display:none}
+.profile-card{background:#fff;border-radius:18px;width:100%;max-width:460px;max-height:88vh;overflow:auto;padding:28px;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.profile-close{position:absolute;top:14px;right:14px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:15px;color:var(--muted)}
+.profile-close:hover{color:var(--ink);border-color:var(--faint)}
+.profile-head{text-align:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.profile-head .avatar{width:76px;height:76px;font-size:26px;background:var(--accent);margin:0 auto 14px}
+.profile-head h2{margin:0;font-size:21px;letter-spacing:-.02em}
+.profile-head .role{color:var(--accent);font-weight:700;font-size:13px;margin-top:4px}
+.profile-head .email{color:var(--muted);font-size:13px;margin-top:3px}
+.profile-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.profile-stats div{background:#fafafa;border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.profile-stats b{display:block;font-size:17px}
+.profile-stats small{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.05em;font-weight:650}
+.profile-list{list-style:none;margin:0;padding:0}
+.profile-list li{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:13.5px}
+.profile-list li:last-child{border-bottom:none}
+.profile-list .code{color:var(--accent);font-weight:750;font-size:11.5px}
+.profile-list .grade{font-weight:800;white-space:nowrap}
+.profile-card h3.section{margin:6px 0 4px;font-size:14px}
+@media(max-width:900px){.profile-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.profile-grid{grid-template-columns:1fr}}

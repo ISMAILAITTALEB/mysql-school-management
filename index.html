@@ -15,6 +15,7 @@
   <nav>
     <a href="#overview" class="active">Overview</a>
     <a href="#students">Students</a>
+    <a href="#teachers">Teachers</a>
     <a href="#courses">Courses</a>
     <a href="#grades">Grades</a>
   </nav>
@@ -40,9 +41,15 @@
       <input id="search" type="search" placeholder="Search student..." />
     </div>
     <div class="table-wrap"><table>
-      <thead><tr><th>Student</th><th>Email</th><th>Courses</th><th>Average</th><th>Result</th></tr></thead>
+      <thead><tr><th>Student</th><th>Email</th><th>Courses</th><th>Average</th><th>Result</th><th></th></tr></thead>
       <tbody id="studentRows"></tbody>
     </table></div>
+  </section>
+
+
+  <section class="panel" id="teachers">
+    <div class="panel-head"><div><h2>Teachers</h2><span class="panel-sub">Teacher profile cards — click a card for the full profile</span></div></div>
+    <div class="profile-grid" id="teacherGrid"></div>
   </section>
 
   <section class="panel" id="courses">
@@ -57,6 +64,9 @@
 
   <footer>Front-end demo with the seed data from <code>seed.sql</code> · Real database runs locally with MySQL + <code>app.py</code></footer>
 </main>
+<div class="modal-backdrop" id="profileModal" hidden>
+  <div class="profile-card" role="dialog" aria-modal="true" id="profileCard"></div>
+</div>
 <script src="script.js"></script>
 </body>
 </html>
