@@ -5,20 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>School Management — MySQL Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>Students — Teachers — Courses — Grades — Casablanca — Est. MMXXVI —&nbsp;</span><span>Students — Teachers — Courses — Grades — Casablanca — Est. MMXXVI —&nbsp;</span>
+</div></div>
+
 <aside class="sidebar">
-  <div class="logo"><span class="logo-mark">S</span> School<span>DB</span></div>
-  <p class="nav-label">Main menu</p>
+  <div class="logo"><span class="logo-mark">S</span><span>School<em>DB</em></span></div>
+  <p class="nav-label">Index / Main menu</p>
   <nav>
-    <a href="#overview" class="active">Overview</a>
-    <a href="#students">Students</a>
-    <a href="#teachers">Teachers</a>
-    <a href="#courses">Courses</a>
-    <a href="#grades">Grades</a>
+    <a href="#overview" class="active"><i>01</i>Overview</a>
+    <a href="#students"><i>02</i>Students</a>
+    <a href="#teachers"><i>03</i>Teachers</a>
+    <a href="#courses"><i>04</i>Courses</a>
+    <a href="#grades"><i>05</i>Grades</a>
   </nav>
+  <p class="side-note">The registrar&rsquo;s<br /><em>annual review.</em></p>
   <div class="side-user">
     <span class="avatar">IA</span>
     <div><strong>Ismail Ait taleb</strong><small>Administrator</small></div>
@@ -27,18 +33,20 @@
 
 <main>
   <header class="topbar" id="overview">
-    <div>
-      <h1>School Management</h1>
-      <p>MySQL database dashboard — students, teachers, courses and grades</p>
+    <p class="kicker">Nº 10 — The School Issue · MySQL Dashboard</p>
+    <h1>School<br /><em>Management</em></h1>
+    <div class="lede-row">
+      <p class="lede">Students, teachers, courses and grades — the whole institution, set in type and ruled with hairlines.</p>
+      <p class="folio">Vol. I<br />Casablanca, MA</p>
     </div>
   </header>
 
-  <section class="stats" id="stats"></section>
+  <section class="stats" id="stats" aria-label="School statistics"></section>
 
-  <section class="panel" id="students">
+  <section class="panel panel--offset" id="students">
     <div class="panel-head">
-      <div><h2>Students</h2><span class="panel-sub">Table: students + grades (AVG)</span></div>
-      <input id="search" type="search" placeholder="Search student..." />
+      <div><p class="sec-no">01 / The Register</p><h2>Students</h2><span class="panel-sub">Table: students + grades (AVG) — select a profile to read it in full</span></div>
+      <input id="search" type="search" placeholder="Search student..." aria-label="Search student" />
     </div>
     <div class="table-wrap"><table>
       <thead><tr><th>Student</th><th>Email</th><th>Courses</th><th>Average</th><th>Result</th><th></th></tr></thead>
@@ -46,23 +54,22 @@
     </table></div>
   </section>
 
-
   <section class="panel" id="teachers">
-    <div class="panel-head"><div><h2>Teachers</h2><span class="panel-sub">Teacher profile cards — click a card for the full profile</span></div></div>
+    <div class="panel-head"><div><p class="sec-no">02 / The Faculty</p><h2>Teachers</h2><span class="panel-sub">Teacher profile cards — click a card for the full profile</span></div></div>
     <div class="profile-grid" id="teacherGrid"></div>
   </section>
 
-  <section class="panel" id="courses">
-    <div class="panel-head"><div><h2>Courses</h2><span class="panel-sub">Table: courses JOIN teachers</span></div></div>
+  <section class="panel panel--offset" id="courses">
+    <div class="panel-head"><div><p class="sec-no">03 / The Curriculum</p><h2>Courses</h2><span class="panel-sub">Table: courses JOIN teachers</span></div></div>
     <div class="course-grid" id="courseGrid"></div>
   </section>
 
   <section class="panel" id="grades">
-    <div class="panel-head"><div><h2>Top students</h2><span class="panel-sub">Best average grade — SQL GROUP BY + AVG</span></div></div>
+    <div class="panel-head"><div><p class="sec-no">04 / The Honours List</p><h2>Top <em>students</em></h2><span class="panel-sub">Best average grade — SQL GROUP BY + AVG</span></div></div>
     <ol class="ranking" id="ranking"></ol>
   </section>
 
-  <footer>Front-end demo with the seed data from <code>seed.sql</code> · Real database runs locally with MySQL + <code>app.py</code></footer>
+  <footer><span>Front-end demo with the seed data from <code>seed.sql</code></span><span>Real database runs locally with MySQL + <code>app.py</code></span><span>Set in Fraunces &amp; Inter</span></footer>
 </main>
 <div class="modal-backdrop" id="profileModal" hidden>
   <div class="profile-card" role="dialog" aria-modal="true" id="profileCard"></div>
