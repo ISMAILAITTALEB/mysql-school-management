@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>School Management — MySQL Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<aside class="sidebar">
+  <div class="logo"><span class="logo-mark">S</span> School<span>DB</span></div>
+  <p class="nav-label">Main menu</p>
+  <nav>
+    <a href="#overview" class="active">Overview</a>
+    <a href="#students">Students</a>
+    <a href="#courses">Courses</a>
+    <a href="#grades">Grades</a>
+  </nav>
+  <div class="side-user">
+    <span class="avatar">IA</span>
+    <div><strong>Ismail Ait taleb</strong><small>Administrator</small></div>
+  </div>
+</aside>
+
+<main>
+  <header class="topbar" id="overview">
+    <div>
+      <h1>School Management</h1>
+      <p>MySQL database dashboard — students, teachers, courses and grades</p>
+    </div>
+    <span class="db-badge"><span class="dot"></span> MySQL · school_management</span>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="panel" id="students">
+    <div class="panel-head">
+      <div><h2>Students</h2><span class="panel-sub">Table: students + grades (AVG)</span></div>
+      <input id="search" type="search" placeholder="Search student..." />
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Student</th><th>Email</th><th>Courses</th><th>Average</th><th>Result</th></tr></thead>
+      <tbody id="studentRows"></tbody>
+    </table></div>
+  </section>
+
+  <section class="panel" id="courses">
+    <div class="panel-head"><div><h2>Courses</h2><span class="panel-sub">Table: courses JOIN teachers</span></div></div>
+    <div class="course-grid" id="courseGrid"></div>
+  </section>
+
+  <section class="panel" id="grades">
+    <div class="panel-head"><div><h2>Top students</h2><span class="panel-sub">Best average grade — SQL GROUP BY + AVG</span></div></div>
+    <ol class="ranking" id="ranking"></ol>
+  </section>
+
+  <footer>Front-end demo with the seed data from <code>seed.sql</code> · Real database runs with Docker + <code>app.py</code></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
